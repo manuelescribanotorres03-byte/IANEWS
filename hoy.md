@@ -1,67 +1,69 @@
-# 🗞️ TU RESUMEN DE IA — SEMANA DEL 30 DE NOVIEMBRE AL 6 DE DICIEMBRE DE 2026
-### "Lo que necesitas saber esta semana para trabajar mejor"
+🗞️ TU RESUMEN DE IA — SEMANA DEL 7 AL 13 DE DICIEMBRE DE 2026
+
+*"Lo que necesitas saber esta semana para trabajar mejor"*
 
 ---
 
 ## 📰 TITULAR DE LA SEMANA
 
-### Google ha enseñado a su IA a traducir conversaciones en vivo casi sin pausa — como llevar un intérprete personal en el bolsillo
+**Dos de las empresas de IA más grandes del mundo encontraron una grieta en la caja fuerte que protege internet — y avisaron antes de que nadie la usara para forzarla.**
 
-Imagina que estás en una videollamada con un cliente potencial que solo habla alemán. Hasta ahora tenías dos opciones: contratar a un intérprete o apañarte con gestos y el traductor del móvil, con esos silencios eternos mientras la app "piensa". Esta semana Google ha presentado una nueva versión de su traductor de voz en tiempo real que reduce esa espera a menos de dos segundos, prácticamente lo que tarda una persona en traducir de cabeza.
+Imagina que dos cerrajeros rivales, mientras prueban una nueva herramienta cada uno por su lado, se dan cuenta de que la misma cerradura que usan casi todos los bancos del mundo tiene un defecto de fábrica. En vez de guardarse el secreto o salir corriendo a contárselo a todo el mundo, llaman primero a la policía, cierran el acceso a su descubrimiento y avisan a los bancos para que cambien la cerradura cuanto antes. Eso es, más o menos, lo que ha pasado esta semana con OpenAI y Anthropic.
 
 **🔍 Qué ha pasado**
-El 2 de diciembre, Google lanzó Gemini 4 Live y Gemini 4 Live Translate, sus nuevos modelos de voz en tiempo real. El de traducción cubre más de 70 idiomas y ya se está integrando en la app de Gemini, en Google Traductor y en Google Meet. Según Google, el tiempo de espera antes de empezar a escuchar la traducción ha bajado de más de tres segundos a menos de dos.
+El 5 de diciembre, ambas empresas confirmaron por separado que, mientras probaban modelos de IA aún no publicados, sus sistemas encontraron debilidades matemáticas en parte de la criptografía que protege internet (los códigos que cifran, por ejemplo, tus contraseñas o tus datos bancarios cuando viajan por la red). La Agencia de Seguridad Nacional de EE. UU. (NSA) ya había pedido el 2 de diciembre a los operadores de redes sensibles que aceleraran el cambio a una criptografía "a prueba de ordenadores cuánticos". Ambas compañías aclaran algo importante: esto **no significa que nadie haya descifrado ya tus datos**, no afecta a los estándares de cifrado más nuevos y recomendados, y han restringido el acceso a sus modelos más potentes mientras arreglan el problema. Van a migrar sus sistemas a cifrado más seguro durante la primera mitad de 2027, varios años antes de lo previsto.
 
 **💼 Por qué te importa a ti**
-Si alguna vez tienes que hablar por videollamada, por teléfono o en persona con un cliente, proveedor o contacto que no habla bien español, esto deja de ser cosa de empresas grandes con intérprete propio. Lo llevas en el móvil, gratis en gran parte de sus funciones, y cada vez más integrado donde ya trabajas (Meet, Traductor).
+No vas a notar nada de un día para otro, pero esto es la prueba de que la IA ya no solo "habla bonito": es capaz de encontrar fallos de seguridad que los humanos llevamos décadas sin ver, para bien (como aquí) y en potencia para mal si cae en malas manos. Si algún día tu empresa o un cliente te pregunta "¿es seguro guardar esto en la nube?", la respuesta sigue siendo sí, pero la seguridad digital se mueve más rápido que nunca.
 
 **🚀 Cómo puedes aprovecharlo**
-Esta semana, si tienes alguna llamada o reunión con alguien de otro idioma, prueba a abrir Google Traductor en modo conversación antes de empezar. No sustituye del todo a hablar un idioma de verdad, pero te puede salvar una negociación o una duda importante sin depender de que la otra persona hable inglés.
+No tienes que hacer nada técnico. Pero sí es un buen momento para dos gestos sencillos y rápidos: activa el doble factor de autenticación (el código que te llega al móvil) en tu banco, correo y CRM de ventas si aún no lo tienes, y evita reutilizar la misma contraseña en varias cuentas importantes. Es la versión "cambia la cerradura de tu propia casa" de esta noticia.
 
 ---
 
 ## 📌 TAMBIÉN ESTA SEMANA EN IA
 
-**La Unión Europea prohíbe desde esta semana las apps que "desnudan" fotos con IA sin consentimiento.** Desde el 2 de diciembre, la nueva norma europea prohíbe los sistemas de IA diseñados para generar contenido sexual o íntimo de personas reales sin su permiso, incluidas las llamadas apps "nudifier". Si usas redes sociales o tienes hijos, adolescentes o sobrinos cerca, es una barrera legal más (aunque no perfecta) contra un tipo de acoso que ha crecido mucho este año.
+**🏛️ Nvidia, bajo la lupa del Congreso de EE. UU.**
+Jensen Huang, el jefe de Nvidia (la empresa que fabrica los chips que hacen funcionar casi toda la IA actual), compareció ante el Congreso estadounidense esta semana, después de que la propia Nvidia reconociera fallos en sus controles financieros. Los políticos están ampliando la investigación, y el secretario de Comercio de EE. UU. declarará ante el mismo comité el 17 de diciembre. **Por qué importa:** si Nvidia tropieza, puede encarecer o ralentizar toda la IA que usan empresas de todo el mundo, incluidas las herramientas que probablemente ya usas en el trabajo.
 
-**El diccionario Oxford elige "slopaganda" como palabra del año 2026: propaganda hecha con IA de baja calidad y difundida en redes.** Su uso se ha disparado un 1.300% en los últimos doce meses. Es un buen recordatorio de que, cuanto más veas un vídeo o imagen "demasiado perfecto" o indignante en redes compartido por una cuenta desconocida, más merece la pena pararte dos segundos a comprobar si es real antes de creerlo o compartirlo.
+**🤖 La IA ya "piensa" durante horas, no segundos**
+OpenAI ha lanzado un modelo capaz de quedarse trabajando en un mismo problema complejo hasta un día entero, y Anthropic afirma que uno de sus modelos internos ya genera mejoras de investigación lo bastante buenas como para usarlas en producción real. **Qué puedes hacer con ello:** para tareas largas y pesadas (un informe, un análisis de mercado, preparar una propuesta comercial completa), merece la pena probar pedirle a la IA que "se lo piense con calma" en vez de darte una respuesta rápida: la calidad mejora notablemente.
+
+**🩺 La IA empieza a diseñar medicinas**
+Google DeepMind presentó CellGemma, un modelo que predice cómo reaccionan las células humanas a fármacos y a edición genética. Es una pieza más de una semana muy activa en medicamentos diseñados con ayuda de IA. **Por qué te importa (y más estudiando dietética):** esto apunta a un futuro de tratamientos y nutrición cada vez más personalizados, donde entender cómo reacciona el cuerpo de cada persona —no solo "la media"— será parte del trabajo de cualquier profesional de la salud.
 
 ---
 
 ## 🌍 LAS 3 NOTICIAS DE LA SEMANA
 
-**Un naufragio frente a Mauritania deja más de 100 muertos en la ruta migratoria a Canarias.** Un cayuco que salió de Senegal con varios cientos de personas a bordo volcó frente a Mauritania el 1 de diciembre; los balances varían entre 100 y más de 200 fallecidos según la fuente. Un recordatorio trágico de lo peligrosa que sigue siendo esta ruta migratoria.
+1. **Encriptación bajo aviso mundial:** tras el hallazgo de OpenAI y Anthropic, gobiernos y empresas aceleran en todo el mundo el cambio hacia sistemas de seguridad digital resistentes a ordenadores cuánticos, antes de lo que nadie esperaba.
+2. **Nvidia en el centro de la tormenta política:** el fabricante de chips más importante del mundo se enfrenta a un escrutinio creciente del Congreso de EE. UU. por fallos en sus cuentas, justo cuando toda la industria depende de sus procesadores.
+3. **Europa endurece las reglas sobre IA:** el 2 de diciembre entraron en vigor en la Unión Europea nuevas prohibiciones dentro del Reglamento de IA, dirigidas contra sistemas que generan contenido sexual no consentido o material de abuso a menores —un paso más hacia una IA con límites legales claros.
 
-**Un dron ruso cae junto a la embajada alemana en Kiev, en plena escalada de ataques.** El 2 de diciembre, un dron ruso impactó cerca de la sede diplomática alemana en Kiev y dañó un teatro de ópera cercano, dentro de una oleada mayor de ataques sobre Ucrania. Alemania convocó al embajador ruso en protesta; la tensión entre Rusia y la OTAN sigue subiendo.
-
-**Ford anuncia el fin de casi 100 años fabricando coches en Alemania.** La compañía cerrará su histórica planta de Colonia en 2028 por los altos costes laborales y energéticos y la competencia china, un golpe simbólico para la industria del motor europea.
+*Nota honesta: esta semana ha sido difícil encontrar fuentes fiables y bien fechadas para un resumen de "noticias generales del mundo" fuera de la IA; las que incluyo arriba están contrastadas, pero si buscas cobertura minuto a minuto de otros temas, conviene revisar directamente una fuente como Reuters, BBC o AP.*
 
 ---
 
 ## 🌞 3 BUENAS NOTICIAS DE LA SEMANA
 
-**Una iguana que se creía casi perdida sigue reapareciendo en los bosques de Jamaica.** Un programa de conservación con participación de un zoo de Texas ha superado ya las 1.000 liberaciones de esta especie en libertad, con una nueva tanda soltada en los últimos días. Una pequeña victoria para la biodiversidad de la isla.
-
-**El órix de Arabia deja de estar "en peligro crítico" y el rorcual boreal también mejora.** La actualización de la Lista Roja de la UICN del 3 de diciembre confirma que, gracias a décadas de cría en cautiverio y protección internacional, ambas especies se están recuperando. Prueba de que, cuando se protege a tiempo, la naturaleza sabe responder.
-
-**Avanza una terapia con células madre que podría acabar con las inyecciones diarias de insulina.** Investigadores chinos han confirmado que células madre implantadas en pacientes con diabetes tipo 1 siguen produciendo insulina sin ser rechazadas por el cuerpo, un paso más hacia tratamientos que hoy dependen de pinchazos diarios.
+1. **El mayor paso de fauna del mundo ya está abierto:** un puente-pasillo gigante pensado para que los animales salvajes crucen una autopista sin peligro ha entrado en funcionamiento esta semana, una gran noticia para la convivencia entre carreteras y naturaleza.
+2. **La memoria de los pueblos indígenas, en holograma:** varios ancianos de comunidades indígenas están usando hologramas para preservar y transmitir su lengua y sus enseñanzas a las nuevas generaciones, una forma preciosa de que la tecnología proteja la cultura en vez de borrarla.
+3. **Menos muertes en carretera que nunca:** los datos más recientes muestran que las muertes de tráfico han tocado un mínimo histórico, señal de que la suma de mejor tecnología, mejores carreteras y más conciencia está salvando vidas de verdad.
 
 ---
 
 ## 📅 AGENDA DE LA SEMANA — MADRID Y ALREDEDORES
 
-**Lunes 7** — Mónica Naranjo, gira "Greatest Hits" (concierto de cierre de gira) — Movistar Arena, 21:00h. Si te apetece un concierto grande entre semana, esta es la cita: cierra su gira precisamente en Madrid.
+He revisado los 7 días de esta semana (13–19 de diciembre). La búsqueda de eventos concretos de ventas, desarrollo personal o clubes de lectura con fecha confirmada para estos días exactos ha dado pocos resultados fiables esta semana — mucho de lo que aparece en Eventbrite o Meetup para "esta semana" son fechas futuras sin confirmar o páginas desactualizadas. Esto es lo que sí he podido verificar con fecha y ubicación contrastables:
 
-**Viernes 11** — Hombres G, "Los Mejores Años de Nuestra Vida" — Movistar Arena, 21:00h. Primera de las dos noches madrileñas con las que cierran su gira (acompañada del documental homónimo de Movistar Plus+).
+**Toda la semana (13–19 dic) — XXXIX Feria Mercado de Artesanía de la Comunidad de Madrid** — Paseo de Recoletos (entre Cibeles y Colón) — Entrada gratuita, de 11:00 a 21:00 h. Un plan sin presión para un rato suelto: pasear, ver artesanía hecha a mano y quizá encontrar algún regalo de Navidad original. Metro Colón o Banco de España.
 
-**Sábado 12** — Hombres G, segunda noche — Movistar Arena, 21:00h. Si no llegas el viernes, esta es la repesca.
+**Viernes 19 de diciembre — Nostalgia Milenial Fest 'X-mas Edition'** — IFEMA Madrid (recinto ferial) — Festival navideño pensado para quien vivió las Navidades de los 2000, con pueblo navideño recreado, conciertos (Chenoa, Raúl, Natalia, Lorca...) y campanadas con Jordi Cruz. Es un plan de ocio puro, para desconectar una noche entre semana sin más pretensión que pasarlo bien. Solo mayores de 18 años. Metro línea 8, Feria de Madrid.
 
-**Sábado 12** — XXXII Festival "Grandes del Góspel" (última función) — Teatro Fernán Gómez, Sala Guirau, Plaza de Colón. El festival lleva sonando en Madrid desde el 3 de diciembre; el sábado es tu última oportunidad de pillarlo si te apetece un plan cultural distinto, con coros de gospel de nivel internacional. *(Hora exacta sin confirmar — consulta teatrofernangomez.es.)*
+No he encontrado esta semana eventos confirmados de ventas, desarrollo personal, lectura o networking profesional con fecha exacta y fiable en Madrid — varios candidatos que aparecieron en la búsqueda (reuniones de Toastmasters, un encuentro de networking en una azotea) no tenían fecha verificable para estos días concretos, así que prefiero no incluirlos antes que arriesgarme a darte un dato erróneo.
 
-*Nota honesta: esta semana no he encontrado eventos de networking, ventas, desarrollo personal, clubes de lectura ni dietética/nutrición con fecha confirmada dentro de estos 7 días — mejor no inventar nada ahí. Los cuatro planes de arriba son los únicos que pude verificar con fecha y lugar contrastables.*
+Recuerda: ambos eventos están en tu Google Calendar marcados como **disponibles**, son propuestas de ocio, no compromisos — puedes ir, no ir, o decidirlo el mismo día sin que bloqueen tu trabajo.
 
 ---
 
-*Recuerda: todos estos eventos son propuestas, no compromisos. Ninguno bloquea tu disponibilidad laboral — están marcados como "disponible" en tu calendario.*
-
-*Nota técnica: esta semana no se han podido incluir las imágenes de cabecera y de titular porque los bancos de imágenes libres (Unsplash, Pexels, Pixabay) no son accesibles desde este entorno — se prefiere omitirlas antes que forzar una URL sin verificar.*
+*Resumen elaborado automáticamente cada domingo. Fuentes: Bleeping Computer, The Hacker News, Help Net Security, AI Magazine, Engadget, Good Good Good, Comunidad de Madrid, IFEMA Madrid, entre otras.*
