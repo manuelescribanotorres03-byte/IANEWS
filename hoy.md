@@ -1,67 +1,61 @@
-# 🗞️ TU RESUMEN DE IA — SEMANA DEL 30 DE NOVIEMBRE AL 6 DE DICIEMBRE DE 2026
+# 🗞️ TU RESUMEN DE IA — SEMANA DEL 14 AL 20 DE DICIEMBRE DE 2026
 ### "Lo que necesitas saber esta semana para trabajar mejor"
 
 ---
 
 ## 📰 TITULAR DE LA SEMANA
 
-### Google ha enseñado a su IA a traducir conversaciones en vivo casi sin pausa — como llevar un intérprete personal en el bolsillo
+### El asistente de voz de Google ya no se queda "colgado" esperando: ahora hace varias cosas a la vez y sigue trabajando aunque cuelgues la llamada
 
-Imagina que estás en una videollamada con un cliente potencial que solo habla alemán. Hasta ahora tenías dos opciones: contratar a un intérprete o apañarte con gestos y el traductor del móvil, con esos silencios eternos mientras la app "piensa". Esta semana Google ha presentado una nueva versión de su traductor de voz en tiempo real que reduce esa espera a menos de dos segundos, prácticamente lo que tarda una persona en traducir de cabeza.
+Imagina que vas conduciendo hacia una visita a un cliente y le pides a tu asistente de voz que te busque un restaurante cerca para comer luego, te recuerde enviar un presupuesto al llegar a casa y te resuma un correo que te acaba de entrar. Hasta ahora tenías que pedírselo una cosa detrás de otra, esperando a que terminara cada tarea antes de pasar a la siguiente. Esta semana Google ha cambiado eso.
 
 **🔍 Qué ha pasado**
-El 2 de diciembre, Google lanzó Gemini 4 Live y Gemini 4 Live Translate, sus nuevos modelos de voz en tiempo real. El de traducción cubre más de 70 idiomas y ya se está integrando en la app de Gemini, en Google Traductor y en Google Meet. Según Google, el tiempo de espera antes de empezar a escuchar la traducción ha bajado de más de tres segundos a menos de dos.
+El 14 de diciembre, Google empezó a desplegar en todo el mundo (en más de 70 idiomas) una actualización de Gemini Live, su asistente de voz. La novedad: ahora puede atender varias peticiones en la misma conversación, trabajando en ellas en paralelo, y —lo más llamativo— seguir completando esas tareas después de que cuelgues la llamada, avisándote cuando estén listas. También puede conectarse con tu Gmail, Calendar, Drive y Docs para rematar encargos reales, no solo responder preguntas.
 
 **💼 Por qué te importa a ti**
-Si alguna vez tienes que hablar por videollamada, por teléfono o en persona con un cliente, proveedor o contacto que no habla bien español, esto deja de ser cosa de empresas grandes con intérprete propio. Lo llevas en el móvil, gratis en gran parte de sus funciones, y cada vez más integrado donde ya trabajas (Meet, Traductor).
+Si usas el móvil para organizarte entre visitas, llamadas y recados (que es justo el día a día de un comercial), esto es pasar de un asistente que "escucha y contesta" a uno que de verdad te quita tareas de encima mientras tú sigues a lo tuyo. Y está disponible sin pagar ningún plan de pago de Google AI.
 
 **🚀 Cómo puedes aprovecharlo**
-Esta semana, si tienes alguna llamada o reunión con alguien de otro idioma, prueba a abrir Google Traductor en modo conversación antes de empezar. No sustituye del todo a hablar un idioma de verdad, pero te puede salvar una negociación o una duda importante sin depender de que la otra persona hable inglés.
+Esta semana, prueba a pedirle a Gemini Live (en la app de Gemini, con el micrófono) dos o tres cosas seguidas en la misma conversación —por ejemplo, "búscame tal dirección", "recuérdame llamar a fulano a las 5" y "resume este correo"— y comprueba cómo sigue trabajando en segundo plano aunque cambies de pantalla o cuelgues.
 
 ---
 
 ## 📌 TAMBIÉN ESTA SEMANA EN IA
 
-**La Unión Europea prohíbe desde esta semana las apps que "desnudan" fotos con IA sin consentimiento.** Desde el 2 de diciembre, la nueva norma europea prohíbe los sistemas de IA diseñados para generar contenido sexual o íntimo de personas reales sin su permiso, incluidas las llamadas apps "nudifier". Si usas redes sociales o tienes hijos, adolescentes o sobrinos cerca, es una barrera legal más (aunque no perfecta) contra un tipo de acoso que ha crecido mucho este año.
+**OpenAI dice que una IA suya (todavía sin publicar) ha demostrado un problema matemático con un premio de un millón de dólares, la conjetura de Beal, abierto desde 1993.** La empresa publicó el 14 de diciembre un artículo con la supuesta demostración, revisada por un programa informático pero todavía no por otros matemáticos independientes. Dato curioso más que aplicación práctica: es otra señal de que estos modelos empiezan a tocar terreno que hasta hace poco era solo de especialistas humanos — pero, como aún no está verificado por la comunidad científica, conviene leerlo con cautela antes de darlo por hecho.
 
-**El diccionario Oxford elige "slopaganda" como palabra del año 2026: propaganda hecha con IA de baja calidad y difundida en redes.** Su uso se ha disparado un 1.300% en los últimos doce meses. Es un buen recordatorio de que, cuanto más veas un vídeo o imagen "demasiado perfecto" o indignante en redes compartido por una cuenta desconocida, más merece la pena pararte dos segundos a comprobar si es real antes de creerlo o compartirlo.
+**Un cofundador de Anthropic (la empresa de Claude) ha dicho en una conferencia en Londres que "la singularidad" —el momento en que los humanos ya no podemos seguir el ritmo de la IA— puede que ya haya empezado.** La afirmación, hecha el 15 de diciembre, generó bastante revuelo, pero también encontró a varios expertos que no están de acuerdo y la consideran exagerada. Ni para alarmarse ni para ignorarlo del todo: es un buen termómetro de hacia dónde apunta el debate, pero no un hecho confirmado.
 
 ---
 
 ## 🌍 LAS 3 NOTICIAS DE LA SEMANA
 
-**Un naufragio frente a Mauritania deja más de 100 muertos en la ruta migratoria a Canarias.** Un cayuco que salió de Senegal con varios cientos de personas a bordo volcó frente a Mauritania el 1 de diciembre; los balances varían entre 100 y más de 200 fallecidos según la fuente. Un recordatorio trágico de lo peligrosa que sigue siendo esta ruta migratoria.
+**Gadi Eisenkot sustituye a Benjamin Netanyahu como primer ministro de Israel.** El 10 de diciembre la Knéset respaldó su gobierno (de coalición minoritaria) con 58 votos a favor; Netanyahu, tras casi 19 años en el cargo en distintas etapas, pasa a la oposición. Es un cambio de liderazgo relevante en plena región en tensión.
 
-**Un dron ruso cae junto a la embajada alemana en Kiev, en plena escalada de ataques.** El 2 de diciembre, un dron ruso impactó cerca de la sede diplomática alemana en Kiev y dañó un teatro de ópera cercano, dentro de una oleada mayor de ataques sobre Ucrania. Alemania convocó al embajador ruso en protesta; la tensión entre Rusia y la OTAN sigue subiendo.
+**La cumbre del G20 termina sin acuerdos sobre las guerras en curso ni sobre cambio climático.** Las grandes economías del mundo se reunieron a mediados de semana sin lograr consensos en los temas más urgentes de la agenda internacional, mientras Putin defendía los ataques a Ucrania pese a las críticas de otros líderes.
 
-**Ford anuncia el fin de casi 100 años fabricando coches en Alemania.** La compañía cerrará su histórica planta de Colonia en 2028 por los altos costes laborales y energéticos y la competencia china, un golpe simbólico para la industria del motor europea.
+**Muere a los 94 años el cacique Raoni Metuktire, histórico defensor de la Amazonia y del pueblo kayapó.** Su figura fue clave durante décadas en la lucha internacional por la protección de la selva amazónica frente a la deforestación.
 
 ---
 
 ## 🌞 3 BUENAS NOTICIAS DE LA SEMANA
 
-**Una iguana que se creía casi perdida sigue reapareciendo en los bosques de Jamaica.** Un programa de conservación con participación de un zoo de Texas ha superado ya las 1.000 liberaciones de esta especie en libertad, con una nueva tanda soltada en los últimos días. Una pequeña victoria para la biodiversidad de la isla.
+**El agua potable segura ha salvado 3,8 millones de vidas en los últimos años, según datos recogidos esta semana.** Un recordatorio de que las inversiones en saneamiento básico, aunque no sean noticia llamativa, salvan muchísimas más vidas de las que parece.
 
-**El órix de Arabia deja de estar "en peligro crítico" y el rorcual boreal también mejora.** La actualización de la Lista Roja de la UICN del 3 de diciembre confirma que, gracias a décadas de cría en cautiverio y protección internacional, ambas especies se están recuperando. Prueba de que, cuando se protege a tiempo, la naturaleza sabe responder.
+**Las emisiones de dióxido de azufre siguen cayendo a nivel global y Corea del Sur ha reducido las suyas un 18%.** Son señales concretas de que varias políticas de aire limpio puestas en marcha hace años ya se están notando en los datos reales.
 
-**Avanza una terapia con células madre que podría acabar con las inyecciones diarias de insulina.** Investigadores chinos han confirmado que células madre implantadas en pacientes con diabetes tipo 1 siguen produciendo insulina sin ser rechazadas por el cuerpo, un paso más hacia tratamientos que hoy dependen de pinchazos diarios.
+**India alcanza un nuevo hito en esperanza de vida, según cifras publicadas esta semana.** Un indicador que combina mejoras en sanidad, nutrición y condiciones de vida de cientos de millones de personas — una buena noticia a lo grande.
 
 ---
 
 ## 📅 AGENDA DE LA SEMANA — MADRID Y ALREDEDORES
 
-**Lunes 7** — Mónica Naranjo, gira "Greatest Hits" (concierto de cierre de gira) — Movistar Arena, 21:00h. Si te apetece un concierto grande entre semana, esta es la cita: cierra su gira precisamente en Madrid.
+**Martes 22** — Concierto de Melendi — Movistar Arena, sobre las 20:30h (hay fuentes que apuntan a las 19:30h; confirma la hora en tu entrada) — Si te apetece un plan de ocio entre semana, es de los pocos conciertos grandes confirmados en Madrid esta semana navideña (forma parte de sus tres noches en la ciudad, 21, 22 y 23 de diciembre).
 
-**Viernes 11** — Hombres G, "Los Mejores Años de Nuestra Vida" — Movistar Arena, 21:00h. Primera de las dos noches madrileñas con las que cierran su gira (acompañada del documental homónimo de Movistar Plus+).
-
-**Sábado 12** — Hombres G, segunda noche — Movistar Arena, 21:00h. Si no llegas el viernes, esta es la repesca.
-
-**Sábado 12** — XXXII Festival "Grandes del Góspel" (última función) — Teatro Fernán Gómez, Sala Guirau, Plaza de Colón. El festival lleva sonando en Madrid desde el 3 de diciembre; el sábado es tu última oportunidad de pillarlo si te apetece un plan cultural distinto, con coros de gospel de nivel internacional. *(Hora exacta sin confirmar — consulta teatrofernangomez.es.)*
-
-*Nota honesta: esta semana no he encontrado eventos de networking, ventas, desarrollo personal, clubes de lectura ni dietética/nutrición con fecha confirmada dentro de estos 7 días — mejor no inventar nada ahí. Los cuatro planes de arriba son los únicos que pude verificar con fecha y lugar contrastables.*
+*Nota honesta: esta semana, al caer en plenas fiestas navideñas, no he encontrado eventos con fecha confirmada de networking, ventas, desarrollo personal, clubes de lectura, dietética/nutrición ni meetups profesionales en Madrid o alrededores — es una semana floja para ese tipo de agenda. El concierto de Melendi es el único plan que he podido verificar con fecha, lugar y fuente contrastables; el resto de propuestas que encontré en la búsqueda (ferias, networkings, talleres) tenían fechas de otras semanas o años, así que prefiero no incluirlas antes que arriesgarme a darte un dato erróneo.*
 
 ---
 
-*Recuerda: todos estos eventos son propuestas, no compromisos. Ninguno bloquea tu disponibilidad laboral — están marcados como "disponible" en tu calendario.*
+*Recuerda: este evento es una propuesta, no un compromiso. No bloquea tu disponibilidad laboral — está marcado como "disponible" en tu calendario.*
 
-*Nota técnica: esta semana no se han podido incluir las imágenes de cabecera y de titular porque los bancos de imágenes libres (Unsplash, Pexels, Pixabay) no son accesibles desde este entorno — se prefiere omitirlas antes que forzar una URL sin verificar.*
+*Nota técnica: esta semana tampoco ha sido posible incluir las imágenes de cabecera y de titular porque los bancos de imágenes libres (Unsplash, Pexels, Pixabay) no son accesibles desde este entorno — se prefiere omitirlas antes que forzar una URL sin verificar.*
