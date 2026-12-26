@@ -1,61 +1,78 @@
-# 🗞️ TU RESUMEN DE IA — SEMANA DEL 14 AL 20 DE DICIEMBRE DE 2026
+# 🗞️ TU RESUMEN DE IA — SEMANA DEL 20 AL 26 DE DICIEMBRE DE 2026
 ### "Lo que necesitas saber esta semana para trabajar mejor"
 
 ---
 
 ## 📰 TITULAR DE LA SEMANA
+━━━━━━━━━━━━━━━━━━━━━━━━
 
-### El asistente de voz de Google ya no se queda "colgado" esperando: ahora hace varias cosas a la vez y sigue trabajando aunque cuelgues la llamada
+### Meta acaba de hacer que tu asistente de IA pueda quedar con el asistente de IA de tu amigo... sin que vosotros dos crucéis ni un mensaje
 
-Imagina que vas conduciendo hacia una visita a un cliente y le pides a tu asistente de voz que te busque un restaurante cerca para comer luego, te recuerde enviar un presupuesto al llegar a casa y te resuma un correo que te acaba de entrar. Hasta ahora tenías que pedírselo una cosa detrás de otra, esperando a que terminara cada tarea antes de pasar a la siguiente. Esta semana Google ha cambiado eso.
+Imagina que quieres quedar con un compañero de equipo para repasar la semana, pero entre turnos de visitas, llamadas y el típico "¿te viene bien el jueves?" de ida y vuelta, el plan se queda siempre a medias. Esta semana Meta ha decidido meterse justo en ese hueco.
 
 **🔍 Qué ha pasado**
-El 14 de diciembre, Google empezó a desplegar en todo el mundo (en más de 70 idiomas) una actualización de Gemini Live, su asistente de voz. La novedad: ahora puede atender varias peticiones en la misma conversación, trabajando en ellas en paralelo, y —lo más llamativo— seguir completando esas tareas después de que cuelgues la llamada, avisándote cuando estén listas. También puede conectarse con tu Gmail, Calendar, Drive y Docs para rematar encargos reales, no solo responder preguntas.
+El 21 de diciembre, Meta lanzó **Muse Network**: ahora el asistente de IA personal de cada usuario (llamado Muse) puede hablar directamente con el Muse de otra persona —con permiso de los dos— para comparar agendas y cerrar un plan sin que ninguno de los dos escriba un solo mensaje. También estrena "Shared Spaces": listas de la compra o planificadores de viaje compartidos entre varias personas. De momento está en Reino Unido, la Unión Europea y la India, y Meta ya prepara llevarlo a WhatsApp.
 
 **💼 Por qué te importa a ti**
-Si usas el móvil para organizarte entre visitas, llamadas y recados (que es justo el día a día de un comercial), esto es pasar de un asistente que "escucha y contesta" a uno que de verdad te quita tareas de encima mientras tú sigues a lo tuyo. Y está disponible sin pagar ningún plan de pago de Google AI.
+Si vives entre visitas comerciales, llamadas de seguimiento y cuadrar huecos con compañeros o clientes, esto apunta a un futuro cercano en el que parte de ese "a ver cuándo quedamos" lo resuelve la tecnología sola. Ojo con un matiz importante: un regulador británico ya ha avisado a Meta de que deje hueco a asistentes de otras empresas dentro de WhatsApp, así que esto no está ni mucho menos cerrado ni es perfecto todavía. Y hay un tema de privacidad real: tu agenda y tus planes de viaje dicen mucho de ti, aunque los compartas "solo para esto".
 
 **🚀 Cómo puedes aprovecharlo**
-Esta semana, prueba a pedirle a Gemini Live (en la app de Gemini, con el micrófono) dos o tres cosas seguidas en la misma conversación —por ejemplo, "búscame tal dirección", "recuérdame llamar a fulano a las 5" y "resume este correo"— y comprueba cómo sigue trabajando en segundo plano aunque cambies de pantalla o cuelgues.
+Esta semana, si Meta ya te ofrece Muse en tu zona, pruébalo para algo sencillo y sin datos sensibles —por ejemplo, cuadrar un café con un amigo— y así te haces una idea de qué tareas podrás delegar de verdad el año que viene sin preocuparte por lo que comparte de ti.
 
 ---
 
 ## 📌 TAMBIÉN ESTA SEMANA EN IA
+━━━━━━━━━━━━━━━━━━━━━━━━
 
-**OpenAI dice que una IA suya (todavía sin publicar) ha demostrado un problema matemático con un premio de un millón de dólares, la conjetura de Beal, abierto desde 1993.** La empresa publicó el 14 de diciembre un artículo con la supuesta demostración, revisada por un programa informático pero todavía no por otros matemáticos independientes. Dato curioso más que aplicación práctica: es otra señal de que estos modelos empiezan a tocar terreno que hasta hace poco era solo de especialistas humanos — pero, como aún no está verificado por la comunidad científica, conviene leerlo con cautela antes de darlo por hecho.
+**OpenAI ha creado su modelo más potente hasta la fecha... y no te va a dejar tocarlo.**
+El 21 de diciembre presentó **GPT-Ada**, un modelo capaz de ayudar en diseño de chips y matemáticas avanzadas, pero solo lo ha abierto a un grupo cerrado de grandes empresas (Shopify, Mazda, Epic Games...) dentro de un programa llamado *Voyager*, de pago. Algunos lo han descrito como *"una cuerda de terciopelo, no un producto"*: lo mejor de la IA, cada vez más reservado a quien puede pagarlo. *Qué puedes hacer:* de momento, nada directo — pero es una buena señal de que, si trabajas con grandes clientes, puede que ya estén usando herramientas que tú todavía no ves.
 
-**Un cofundador de Anthropic (la empresa de Claude) ha dicho en una conferencia en Londres que "la singularidad" —el momento en que los humanos ya no podemos seguir el ritmo de la IA— puede que ya haya empezado.** La afirmación, hecha el 15 de diciembre, generó bastante revuelo, pero también encontró a varios expertos que no están de acuerdo y la consideran exagerada. Ni para alarmarse ni para ignorarlo del todo: es un buen termómetro de hacia dónde apunta el debate, pero no un hecho confirmado.
+**Los modelos de IA están mejorando al doble de rápido que el año pasado, según la propia OpenAI.**
+Un informe publicado el 23 de diciembre asegura que su medida interna de "capacidad" subió 22 puntos en 2026, frente a 9 puntos en 2025. *(Dato con una pega: viene de un informe de la propia empresa, así que conviene leerlo con cierta distancia hasta verlo confirmado por terceros).* *Qué puedes hacer:* no necesitas perseguir cada novedad — pero sí merece la pena revisar cada pocos meses si la herramienta de IA que usas en tu día a día sigue siendo la más útil, porque el ritmo de cambio no da señales de frenar.
 
 ---
 
 ## 🌍 LAS 3 NOTICIAS DE LA SEMANA
+━━━━━━━━━━━━━━━━━━━━━━━━
 
-**Gadi Eisenkot sustituye a Benjamin Netanyahu como primer ministro de Israel.** El 10 de diciembre la Knéset respaldó su gobierno (de coalición minoritaria) con 58 votos a favor; Netanyahu, tras casi 19 años en el cargo en distintas etapas, pasa a la oposición. Es un cambio de liderazgo relevante en plena región en tensión.
-
-**La cumbre del G20 termina sin acuerdos sobre las guerras en curso ni sobre cambio climático.** Las grandes economías del mundo se reunieron a mediados de semana sin lograr consensos en los temas más urgentes de la agenda internacional, mientras Putin defendía los ataques a Ucrania pese a las críticas de otros líderes.
-
-**Muere a los 94 años el cacique Raoni Metuktire, histórico defensor de la Amazonia y del pueblo kayapó.** Su figura fue clave durante décadas en la lucha internacional por la protección de la selva amazónica frente a la deforestación.
+- **Tregua de Navidad en Ucrania.** El 24 de diciembre entró en vigor un alto el fuego navideño pactado entre EE.UU., Rusia y Ucrania, justo después de un día de bombardeos rusos que mataron a al menos 20 personas. Buena noticia puntual, aunque nadie garantiza que dure más allá de estas fechas.
+- **Tragedia minera en India.** La explosión de una mina de carbón en Bengala Occidental, ocurrida a principios de mes, ha elevado su balance a **42 muertos** confirmados esta semana, tras días de labores de rescate.
+- **Deslizamiento de tierra en Perú.** Un alud vinculado al fenómeno de El Niño dejó al menos 23 muertos el 22 de diciembre, en una de las catástrofes naturales más graves de las últimas semanas en Sudamérica.
 
 ---
 
 ## 🌞 3 BUENAS NOTICIAS DE LA SEMANA
+━━━━━━━━━━━━━━━━━━━━━━━━
 
-**El agua potable segura ha salvado 3,8 millones de vidas en los últimos años, según datos recogidos esta semana.** Un recordatorio de que las inversiones en saneamiento básico, aunque no sean noticia llamativa, salvan muchísimas más vidas de las que parece.
-
-**Las emisiones de dióxido de azufre siguen cayendo a nivel global y Corea del Sur ha reducido las suyas un 18%.** Son señales concretas de que varias políticas de aire limpio puestas en marcha hace años ya se están notando en los datos reales.
-
-**India alcanza un nuevo hito en esperanza de vida, según cifras publicadas esta semana.** Un indicador que combina mejoras en sanidad, nutrición y condiciones de vida de cientos de millones de personas — una buena noticia a lo grande.
+- **El telescopio espacial Roman, de la NASA, ha enviado sus primeras fotos** y una de ellas capta nada menos que **300 millones de estrellas** alrededor del agujero negro central de la Vía Láctea. Ciencia pura para quitarse el sombrero.
+- **El lince ibérico sigue recuperándose y la deforestación de la Amazonía ha caído**, según el balance ambiental de 2026: prueba de que cuando ciencia, conservación y voluntad política reman juntas, la naturaleza responde.
+- **La Sociedad de Conservación de Fauna (WCS)** repasó esta semana sus mejores historias de 2026, entre ellas la rehabilitación de más de **1.000 tortugas de caja** rescatadas en el zoo del Bronx. Pequeñas victorias que suman.
 
 ---
 
 ## 📅 AGENDA DE LA SEMANA — MADRID Y ALREDEDORES
+━━━━━━━━━━━━━━━━━━━━━━━━
 
-**Martes 22** — Concierto de Melendi — Movistar Arena, sobre las 20:30h (hay fuentes que apuntan a las 19:30h; confirma la hora en tu entrada) — Si te apetece un plan de ocio entre semana, es de los pocos conciertos grandes confirmados en Madrid esta semana navideña (forma parte de sus tres noches en la ciudad, 21, 22 y 23 de diciembre).
+*Aviso honesto: esta semana cae en pleno puente de Navidad y Fin de Año, así que la agenda de negocio, ventas y desarrollo personal está prácticamente parada — no he encontrado ningún evento confirmado en esos temas entre hoy y el 1 de enero. Lo que sí hay es ocio de calidad, por si te apetece desconectar estos días.*
 
-*Nota honesta: esta semana, al caer en plenas fiestas navideñas, no he encontrado eventos con fecha confirmada de networking, ventas, desarrollo personal, clubes de lectura, dietética/nutrición ni meetups profesionales en Madrid o alrededores — es una semana floja para ese tipo de agenda. El concierto de Melendi es el único plan que he podido verificar con fecha, lugar y fuente contrastables; el resto de propuestas que encontré en la búsqueda (ferias, networkings, talleres) tenían fechas de otras semanas o años, así que prefiero no incluirlas antes que arriesgarme a darte un dato erróneo.*
+**Lunes 28 de diciembre**
+- **Amaral — cierre de la gira "Dolce Vita"** — Movistar Arena, Madrid. Despedida de gira de una de las bandas españolas más longevas, por si te apetece un plan de concierto en mitad de las fiestas.
+- **Ara Malikian — "Intruso"** — Teatro Real, Madrid. El violinista más desmelenado del panorama nacional, en uno de los teatros más bonitos de la ciudad.
+
+**Martes 29 de diciembre**
+- **Cupido (concierto)** — Sala La Riviera, Madrid. Plan nocturno de música en directo junto al río.
+
+**Miércoles 30 de diciembre**
+- **Pedro Pastor (concierto)** — Sala But, Madrid. Otra opción de música en vivo para cerrar el año con ritmo.
+
+**Jueves 31 de diciembre**
+- **San Silvestre Vallecana 2026** — Salida en Av. Concha Espina, llegada al Estadio de Vallecas. La carrera popular más famosa de Madrid; si te gusta correr (o solo ver el ambiente), es *el* plan clásico de Nochevieja. *Horario a confirmar en la web oficial, las fuentes no coinciden del todo.*
+- **Fiesta de Fin de Año — Puerta del Sol**, Madrid. Las campanadas y las doce uvas en directo, con todo el ambiente navideño de la ciudad.
+
+*(He creado los seis eventos en tu Google Calendar como "disponible" — son propuestas de ocio, no compromisos, y no bloquean tu trabajo.)*
 
 ---
 
-*Recuerda: este evento es una propuesta, no un compromiso. No bloquea tu disponibilidad laboral — está marcado como "disponible" en tu calendario.*
+📎 **Nota técnica:** esta semana no he podido buscar imágenes libres de derechos para la cabecera y el titular — los bancos de imágenes (Unsplash, Pexels, Pixabay) estaban bloqueados por la configuración de red de esta sesión. Mejor sin imagen que forzar una que no cumpla las reglas de derechos.
 
-*Nota técnica: esta semana tampoco ha sido posible incluir las imágenes de cabecera y de titular porque los bancos de imágenes libres (Unsplash, Pexels, Pixabay) no son accesibles desde este entorno — se prefiere omitirlas antes que forzar una URL sin verificar.*
+🔗 Accede al repositorio completo aquí: https://github.com/manuelescribanotorres03-byte/ianews/blob/claude/nice-mayer-jxjn1z/hoy.md
